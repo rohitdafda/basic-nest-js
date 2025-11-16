@@ -11,6 +11,7 @@ A production-ready NestJS boilerplate with MongoDB support, featuring comprehens
 - ✅ **Authentication Guards**: JWT authentication and role-based access control
 - ✅ **Validation**: Class-validator integration with typed error handling
 - ✅ **Configuration Management**: Global ConfigModule setup
+- ✅ **API Documentation**: Swagger/OpenAPI integration with interactive API explorer
 
 ## Project Structure
 
@@ -55,6 +56,41 @@ $ yarn run start:dev
 # production mode
 $ yarn run start:prod
 ```
+
+## API Documentation
+
+The project includes Swagger/OpenAPI documentation for interactive API exploration.
+
+### Accessing Swagger UI
+
+Once the application is running, access the Swagger documentation at:
+
+```
+http://localhost:3000/api-docs
+```
+
+### Swagger Configuration
+
+The Swagger setup includes:
+
+- **Title**: Nest BoilerPlate API
+- **Description**: The Nest BoilerPlate API documentation
+- **Version**: 1.0
+- **Bearer Auth**: JWT authentication support for protected endpoints
+
+### Using Swagger
+
+1. Start the application in development mode:
+
+   ```bash
+   yarn run start:dev
+   ```
+
+2. Open your browser and navigate to `http://localhost:3000/api-docs`
+
+3. Explore available endpoints, request/response schemas, and test API calls directly from the Swagger UI
+
+4. For protected endpoints, use the "Authorize" button to add your Bearer token
 
 ## Type Safety Features
 
@@ -235,6 +271,7 @@ $ yarn run format
 - `@nestjs/platform-express` - Express adapter
 - `@nestjs/config` - Configuration management
 - `@nestjs/passport` - Authentication
+- `@nestjs/swagger` - API documentation with Swagger/OpenAPI
 
 ### Validation
 
@@ -263,7 +300,7 @@ UNLICENSED - Private project
 
 **Rohit Dafda**
 
-- Email: rohitdafda@gmail.com
+- Email: rohitdafda77@gmail.com
 
 ---
 
